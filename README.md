@@ -1,0 +1,41 @@
+## Hi, I'm Surya 👋
+
+Junior Software Tester in Paderborn, Germany, and M.Sc. student in signal processing at Paderborn University. I like finding out why software breaks, and I enjoy building it too.
+
+**Open to:** software testing, test automation and junior development roles, and a master's thesis in signal processing / ML.
+
+[Website](https://suryamanikumarj.github.io) · [LinkedIn](https://www.linkedin.com/in/jsuryamani) · [Email](mailto:suryamanikumarj@gmail.com)
+
+---
+
+### What I do
+
+🧪 **Testing:** 5 years at IBM (banking apps), JUNG (SAP S/4HANA) and Metamorphosis (image-processing and AI software). Test plans, automation, defect analysis, reporting.
+
+💻 **Development:** Python, Java and web. I built [isgpaderborn.de](https://isgpaderborn.de) and write code that others can run: clean structure, a README, tests and CI from the start.
+
+📈 **Signals and ML:** EEG and audio processing, filtering, feature extraction, CNN and LSTM models.
+
+### Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [EEG Emotion Recognition](https://github.com/suryamanikumarj/Emotion-Recognition) | Five emotions from 29-channel brain signals, 85 % with a CNN / LSTM ensemble. Tested pipeline with CI. | Python, TensorFlow, pytest |
+| [isgpaderborn.de](https://isgpaderborn.de) | Website of the Indian Students' Association Paderborn: events, student guide, partners. | HTML, CSS |
+| [suryamanikumarj.github.io](https://suryamanikumarj.github.io) | My personal page. | HTML, CSS |
+
+<img src="https://raw.githubusercontent.com/suryamanikumarj/Emotion-Recognition/main/docs/assets/pipeline_demo.gif" width="600" alt="EEG pipeline: filtering, segmentation, blink rejection and features">
+
+### Tools
+
+- **Testing:** Selenium WebDriver, REST Assured, Cucumber, pytest, TestRail, Jira, Confluence
+- **Languages:** Python, Java, C++, MATLAB, HTML / CSS
+- **ML and data:** TensorFlow, PyTorch, NumPy, Pandas, scikit-learn
+- **Workflow:** Git, GitHub Actions, GitLab CI, Agile / Scrum
+
+### Right now
+
+- Junior Software Tester at Metamorphosis GmbH
+- Studying signal processing and machine learning at Paderborn University
+- President of ISG Paderborn (two awards at Intercultural Week 2026)
+- Next: publishing my 2025 EEG motor-movement project
