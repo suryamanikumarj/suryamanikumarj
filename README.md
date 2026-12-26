@@ -18,11 +18,16 @@ Junior Software Tester in Paderborn, Germany, and M.Sc. student in signal proces
 
 ### Projects
 
-| Project | What it is | Stack |
-|---|---|---|
-| [EEG Emotion Recognition](https://github.com/suryamanikumarj/Emotion-Recognition) | Five emotions from 29-channel brain signals, 85 % with a CNN / LSTM ensemble. Tested pipeline with CI. | Python, TensorFlow, pytest |
-| [isgpaderborn.de](https://isgpaderborn.de) | Website of the Indian Students' Association Paderborn: events, student guide, partners. | HTML, CSS |
-| [suryamanikumarj.github.io](https://suryamanikumarj.github.io) | My personal page. | HTML, CSS |
+Website I built and run: [isgpaderborn.de](https://isgpaderborn.de) for the Indian Students' Association Paderborn. My personal page: [suryamanikumarj.github.io](https://suryamanikumarj.github.io).
+
+<!-- projects:start -->
+| Project | What it is | Language | Tests | Last update |
+|---|---|---|---|---|
+| [EEG Motor Movement](https://github.com/suryamanikumarj/EEG-Motor-Movement) 🆕 | Classifying hand and foot movements from EEG: filtering, ICA, segmentation and RNN / LSTM / Bi-LSTM models, with tests on sample data | Jupyter Notebook | ✅ passing | 2026-12-21 |
+| [Emotion Recognition](https://github.com/suryamanikumarj/Emotion-Recognition) | Five emotions from 29-channel EEG: tested pipeline from raw signals to a CNN / LSTM ensemble | Python | ✅ passing | 2026-12-20 |
+
+<sub>This list updates itself from my repositories.</sub>
+<!-- projects:end -->
 
 <img src="https://raw.githubusercontent.com/suryamanikumarj/Emotion-Recognition/main/docs/assets/pipeline_demo.gif" width="600" alt="EEG pipeline: filtering, segmentation, blink rejection and features">
 
@@ -38,4 +43,4 @@ Junior Software Tester in Paderborn, Germany, and M.Sc. student in signal proces
 - Junior Software Tester at Metamorphosis GmbH
 - Studying signal processing and machine learning at Paderborn University
 - President of ISG Paderborn (two awards at Intercultural Week 2026)
-- Next: publishing my 2025 EEG motor-movement project
+- Building small apps alongside, like a location-based expense tracker
