@@ -23,10 +23,10 @@ Website I built and run: [isgpaderborn.de](https://isgpaderborn.de) for the Indi
 <!-- projects:start -->
 | Project | What it is | Language | Tests | Last update |
 |---|---|---|---|---|
-| [EEG Motor Movement](https://github.com/suryamanikumarj/EEG-Motor-Movement) 🆕 | Classifying hand and foot movements from EEG: filtering, ICA, segmentation and RNN / LSTM / Bi-LSTM models, with tests on sample data | Jupyter Notebook | ✅ passing | 2026-12-21 |
+| [EEG Motor Movement](https://github.com/suryamanikumarj/EEG-Motor-Movement) 🆕 | Classifying hand and foot movements from EEG: filtering, ICA, segmentation and RNN / LSTM / Bi-LSTM models, with tests on sample data | Python | ✅ passing | 2026-12-26 |
 | [Emotion Recognition](https://github.com/suryamanikumarj/Emotion-Recognition) | EEG emotion recognition (Emotiv EPOC Flex): artifact removal, segmentation, differential entropy, CNN / LSTM ensemble, tested pipeline | Python | ✅ passing | 2026-12-20 |
 
-<sub>This list updates itself from my repositories (2026-12-26 15:43 UTC).</sub>
+<sub>This list updates itself from my repositories (2026-12-26 21:46 UTC).</sub>
 <!-- projects:end -->
 
 <img src="https://raw.githubusercontent.com/suryamanikumarj/Emotion-Recognition/main/docs/assets/pipeline_demo.gif" width="600" alt="EEG pipeline: filtering, segmentation, blink rejection and features">
